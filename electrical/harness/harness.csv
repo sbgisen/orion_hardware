@@ -1,0 +1,158 @@
+cable_id,category,signal,from_device,from_conn,from_gender,from_pin,to_device,to_conn,to_gender,to_pin,awg,color,length_mm,notes
+3d_lidar,modified_cots,VCC,cable:pw_3d_lidar,BARE-WIRE,-,-,mid360,M12-A-12P,F,-,-,red,1500,Solder the bare power leads of the commercial MID-360S cable to pw_3d_lidar (splice)
+3d_lidar,modified_cots,GND,cable:pw_3d_lidar,BARE-WIRE,-,-,mid360,M12-A-12P,F,-,-,black,1500,-
+3d_lidar,modified_cots,ETH,switching_hub,RJ45,M,-,mid360,M12-A-12P,F,-,-,black,1500,-
+5v_dc_input,custom,VCC,low_current_relay,XT60,M,2,dcdc_5v,XT60,F,2,12,red,450,-
+5v_dc_input,custom,GND,low_current_relay,XT60,M,1,dcdc_5v,XT60,F,1,12,black,450,-
+5v_dc_output,custom,VCC,dcdc_5v,XT60,M,2,router,USB-C,M,VBUS,22,red,200,USB-C plug: VBUS and GND only
+5v_dc_output,custom,GND,dcdc_5v,XT60,M,1,router,USB-C,M,GND,22,black,200,-
+12v_dc_input_1,custom,VCC,high_current_relay,XT60,M,2,dcdc_12v_1,XT60,F,2,12,red,290,-
+12v_dc_input_1,custom,GND,high_current_relay,XT60,M,1,dcdc_12v_1,XT60,F,1,12,black,290,-
+12v_dc_input_2,custom,VCC,high_current_relay,XT60,M,2,dcdc_12v_2,XT60,F,2,12,red,370,-
+12v_dc_input_2,custom,GND,high_current_relay,XT60,M,1,dcdc_12v_2,XT60,F,1,12,black,370,-
+12v_dc_output_1,custom,VCC,dcdc_12v_1,XT60,M,2,terminal_block,5.5-4Y,-,-,12,red,50,-
+12v_dc_output_1,custom,GND,dcdc_12v_1,XT60,M,1,terminal_block,5.5-4Y,-,-,12,black,50,-
+12v_dc_output_2,custom,VCC,dcdc_12v_2,XT60,M,2,terminal_block,5.5-4Y,-,-,12,red,50,-
+12v_dc_output_2,custom,GND,dcdc_12v_2,XT60,M,1,terminal_block,5.5-4Y,-,-,12,black,50,-
+19v_dc_1,custom,VCC,low_current_relay,XT60,M,2,dcdc_19v_1,XT60,F,2,12,red,350,-
+19v_dc_1,custom,GND,low_current_relay,XT60,M,1,dcdc_19v_1,XT60,F,1,12,black,350,-
+19v_dc_2,custom,VCC,low_current_relay,XT60,M,2,dcdc_19v_2,XT60,F,2,12,red,350,-
+19v_dc_2,custom,GND,low_current_relay,XT60,M,1,dcdc_19v_2,XT60,F,1,12,black,350,-
+19v_dc_to_pc,custom,VCC,dcdc_19v_1,XT60,M,2,pc,DC-5.5x2.1,M,center,18,red,200,"DC plug OD 5.5mm / ID 2.1mm / barrel 9.5mm, center positive"
+19v_dc_to_pc,custom,GND,dcdc_19v_1,XT60,M,1,pc,DC-5.5x2.1,M,sleeve,18,black,200,-
+batt_1,custom,LOW_VOLTAGE_SIG,battery_controller.J2,JST-XH-6P,F,1,battery.batt_d0,JST-JWPF-6P,M,1,24,red,300,Use JST 06T-JWPF-VSLE-D housing with SWPT-001T-P025 contacts. Pin 6 not populated
+batt_1,custom,OVER_VOLTAGE_SIG,battery_controller.J2,JST-XH-6P,F,2,battery.batt_d0,JST-JWPF-6P,M,2,24,green,300,-
+batt_1,custom,HIGH_TEMPERATURE_SIG,battery_controller.J2,JST-XH-6P,F,3,battery.batt_d0,JST-JWPF-6P,M,3,24,yellow,300,-
+batt_1,custom,SOC1,battery_controller.J2,JST-XH-6P,F,4,battery.batt_d0,JST-JWPF-6P,M,4,24,brown,300,-
+batt_1,custom,SOC2,battery_controller.J2,JST-XH-6P,F,5,battery.batt_d0,JST-JWPF-6P,M,5,24,blue,300,-
+batt_2,custom,EN_IN_REF,battery_controller.J1,JST-XH-8P,F,4,battery.batt_in,JST-JWPF-8P,M,4,24,orange,300,"Use JST 08T-JWPF-VSLE-D housing with SWPT-001T-P025 contacts. Pins 1-3, 6, 7 not populated"
+batt_2,custom,GND,battery_controller.J1,JST-XH-8P,F,5,battery.batt_in,JST-JWPF-8P,M,5,24,red,300,-
+batt_2,custom,EN_IN_SIG,battery_controller.J1,JST-XH-8P,F,8,battery.batt_in,JST-JWPF-8P,M,8,24,blue,300,-
+batt_pw,custom,GND,cable:batt_terminal,MOLEX-MINIFIT-SR-2P,F,1,charge_transfer_delay_relay.J5,MOLEX-MINIFIT-SR-2P,F,1,10,black,350,twist
+batt_pw,custom,VCC,cable:batt_terminal,MOLEX-MINIFIT-SR-2P,F,2,charge_transfer_delay_relay.J5,MOLEX-MINIFIT-SR-2P,F,2,10,red,350,-
+batt_terminal,custom,GND,battery,R5.5-6,-,-,cable:batt_pw,MOLEX-MINIFIT-SR-2P,M,1,10,black,300,Ring terminals for the M6 bolts of the battery: red to + / black to -. twist
+batt_terminal,custom,VCC,battery,R5.5-6,-,-,cable:batt_pw,MOLEX-MINIFIT-SR-2P,M,2,10,red,300,-
+hand_cam_1,cots,USB,pc,USB-A,M,-,hand_camera_1,USB-MICRO-B-3.0,M,-,-,black,3000,-
+hand_cam_2,cots,USB,pc,USB-A,M,-,hand_camera_2,USB-MICRO-B-3.0,M,-,-,black,3000,-
+head_cam,cots,USB,pc,USB-A,M,-,head_camera,USB-C,M,-,-,black,2500,-
+lan_charger,cots,RS485,usb_isolator_1,USB-A,M,-,solar_charge_controller,RJ45,M,-,-,black,1030,USB to RS485 converter cable with RJ45 plug. The PC side goes into the USB isolator plugged into usb_hub_2
+lan_panel,cots,ETH,switching_hub,RJ45,M,-,panel_mount_rj45,RJ45,M,-,-,blue,590,-
+lan_pc,cots,ETH,switching_hub,RJ45,M,-,pc,RJ45,M,-,-,blue,400,-
+lan_wifi,cots,ETH,router,RJ45,M,-,switching_hub,RJ45,M,-,-,black,500,flat cable
+photo,modified_cots,GND,linear_actuator.J3,JST-XH-4P,F,1,photo_interrupter,PM-T65W,F,4,-,blue,1500,Crimp JST XH terminals onto the bare end of a CN-14A connector cable (for PM-T65W)
+photo,modified_cots,OUT,linear_actuator.J3,JST-XH-4P,F,2,photo_interrupter,PM-T65W,F,3,-,white,1500,-
+photo,modified_cots,NC,linear_actuator.J3,JST-XH-4P,F,3,photo_interrupter,PM-T65W,F,2,-,black,1500,-
+photo,modified_cots,VCC,linear_actuator.J3,JST-XH-4P,F,4,photo_interrupter,PM-T65W,F,1,-,brown,1500,-
+pw_3d_lidar,custom,VCC,dcdc_19v_2,XT60,M,2,cable:3d_lidar,BARE-WIRE,-,-,14,red,250,Solder-tin the BARE-WIRE end
+pw_3d_lidar,custom,GND,dcdc_19v_2,XT60,M,1,cable:3d_lidar,BARE-WIRE,-,-,14,black,250,-
+pw_arm_left,custom,VCC,cable:pw_openarm_1,XT60,M,2,openarm_hub_board,XT30(2+2)-F.G.B,F,2,18,red,1600,Populate power pins 1/2 only
+pw_arm_left,custom,GND,cable:pw_openarm_1,XT60,M,1,openarm_hub_board,XT30(2+2)-F.G.B,F,1,18,black,1600,-
+pw_arm_right,custom,VCC,cable:pw_openarm_2,XT60,M,2,openarm_hub_board,XT30(2+2)-F.G.B,F,2,18,red,1800,Populate power pins 1/2 only
+pw_arm_right,custom,GND,cable:pw_openarm_2,XT60,M,1,openarm_hub_board,XT30(2+2)-F.G.B,F,1,18,black,1800,-
+pw_batt_ctrl,custom,VCC,low_current_relay.J4,XT60,M,2,battery_controller.J3,XT60,F,2,12,red,130,-
+pw_batt_ctrl,custom,GND,low_current_relay.J4,XT60,M,1,battery_controller.J3,XT60,F,1,12,black,130,-
+pw_batt_ctrl_charger,custom,VCC,charge_transfer_delay_relay.J11,XT60,M,2,battery_controller.J4,XT60,F,2,12,red,150,-
+pw_batt_ctrl_charger,custom,GND,charge_transfer_delay_relay.J11,XT60,M,1,battery_controller.J4,XT60,F,1,12,black,150,-
+pw_charger_1,custom,VCC,charger_connector,TC5.5-15-ST-C,-,1+,charge_transfer_delay_relay.J2,XT60,M,2,12,red,300,-
+pw_charger_1,custom,GND,charger_connector,TC5.5-15-ST-C,-,1-,charge_transfer_delay_relay.J2,XT60,M,1,12,black,300,-
+pw_charger_2,custom,VCC,charger_connector,TC5.5-15-ST-C,-,2+,charge_transfer_delay_relay.J3,XT60,M,2,12,red,310,-
+pw_charger_2,custom,GND,charger_connector,TC5.5-15-ST-C,-,2-,charge_transfer_delay_relay.J3,XT60,M,1,12,black,310,-
+pw_emi_filter_in,custom,VCC,charge_transfer_delay_relay.J9,XT60,M,2,emi_filter.input,5.5-4Y,-,-,12,red,80,-
+pw_emi_filter_in,custom,GND,charge_transfer_delay_relay.J9,XT60,M,1,emi_filter.input,5.5-4Y,-,-,12,black,80,-
+pw_emi_filter_out,custom,VCC,emi_filter.output,5.5-4Y,-,-,low_current_relay.J2,XT60,F,2,12,red,120,-
+pw_emi_filter_out,custom,GND,emi_filter.output,5.5-4Y,-,-,low_current_relay.J2,XT60,F,1,12,black,120,-
+pw_encoder_1,custom,GND,terminal_block,1.25-4Y,-,-,swerve_encoder,JST-SM-2P,F,1,22,black,350,Wire insulation OD 1.2-1.7mm (JST SM contact range)
+pw_encoder_1,custom,VCC,terminal_block,1.25-4Y,-,-,swerve_encoder,JST-SM-2P,F,2,22,red,350,-
+pw_encoder_2,custom,GND,terminal_block,1.25-4Y,-,-,swerve_encoder,JST-SM-2P,F,1,22,black,300,Wire insulation OD 1.2-1.7mm (JST SM contact range)
+pw_encoder_2,custom,VCC,terminal_block,1.25-4Y,-,-,swerve_encoder,JST-SM-2P,F,2,22,red,300,-
+pw_encoder_3,custom,GND,terminal_block,1.25-4Y,-,-,swerve_encoder,JST-SM-2P,F,1,22,black,350,Wire insulation OD 1.2-1.7mm (JST SM contact range)
+pw_encoder_3,custom,VCC,terminal_block,1.25-4Y,-,-,swerve_encoder,JST-SM-2P,F,2,22,red,350,-
+pw_encoder_4,custom,GND,terminal_block,1.25-4Y,-,-,swerve_encoder,JST-SM-2P,F,1,22,black,300,Wire insulation OD 1.2-1.7mm (JST SM contact range)
+pw_encoder_4,custom,VCC,terminal_block,1.25-4Y,-,-,swerve_encoder,JST-SM-2P,F,2,22,red,300,-
+pw_high_current_relay,custom,VCC,charge_transfer_delay_relay.J10,XT90,M,2,high_current_relay.J2,XT90,M,2,10,red,190,Both ends are male on purpose (XT90H-M at U0 and U1)
+pw_high_current_relay,custom,GND,charge_transfer_delay_relay.J10,XT90,M,1,high_current_relay.J2,XT90,M,1,10,black,190,-
+pw_mppt_batt,custom,VCC,solar_charge_controller.battery,BARE-WIRE,-,-,charge_transfer_delay_relay.J7,XT60,M,2,12,red,370,Solder-tin the BARE-WIRE end
+pw_mppt_batt,custom,GND,solar_charge_controller.battery,BARE-WIRE,-,-,charge_transfer_delay_relay.J7,XT60,M,1,12,black,370,-
+pw_mppt_load,custom,VCC,solar_charge_controller.load,BARE-WIRE,-,-,charge_transfer_delay_relay.J8,XT60,M,2,12,red,420,Solder-tin the BARE-WIRE end
+pw_mppt_load,custom,GND,solar_charge_controller.load,BARE-WIRE,-,-,charge_transfer_delay_relay.J8,XT60,M,1,12,black,420,-
+pw_mppt_pv,custom,VCC,solar_charge_controller.pv,BARE-WIRE,-,-,charge_transfer_delay_relay.J6,XT60,M,2,12,red,320,Solder-tin the BARE-WIRE end
+pw_mppt_pv,custom,GND,solar_charge_controller.pv,BARE-WIRE,-,-,charge_transfer_delay_relay.J6,XT60,M,1,12,black,320,-
+pw_openarm_1,custom,VCC,high_current_relay,XT60,M,2,cable:pw_arm_left,XT60,F,2,12,red,300,-
+pw_openarm_1,custom,GND,high_current_relay,XT60,M,1,cable:pw_arm_left,XT60,F,1,12,black,300,-
+pw_openarm_2,custom,VCC,high_current_relay,XT60,M,2,cable:pw_arm_right,XT60,F,2,12,red,300,-
+pw_openarm_2,custom,GND,high_current_relay,XT60,M,1,cable:pw_arm_right,XT60,F,1,12,black,300,-
+pw_stp_motor_driver,custom,VCC,cable:pw_torso,XT60,M,2,stepper_driver,BARE-WIRE,-,-,16,red,100,Solder-tin the BARE-WIRE end
+pw_stp_motor_driver,custom,GND,cable:pw_torso,XT60,M,1,stepper_driver,BARE-WIRE,-,-,16,black,100,-
+pw_swerve_1,custom,VCC,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,2,12,red,350,-
+pw_swerve_1,custom,GND,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,1,12,black,350,-
+pw_swerve_2,custom,VCC,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,2,12,red,350,-
+pw_swerve_2,custom,GND,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,1,12,black,350,-
+pw_swerve_3,custom,VCC,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,2,12,red,300,-
+pw_swerve_3,custom,GND,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,1,12,black,300,-
+pw_swerve_4,custom,VCC,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,2,12,red,300,-
+pw_swerve_4,custom,GND,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,1,12,black,300,-
+pw_swerve_5,custom,VCC,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,2,12,red,350,-
+pw_swerve_5,custom,GND,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,1,12,black,350,-
+pw_swerve_6,custom,VCC,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,2,12,red,350,-
+pw_swerve_6,custom,GND,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,1,12,black,350,-
+pw_swerve_7,custom,VCC,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,2,12,red,300,-
+pw_swerve_7,custom,GND,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,1,12,black,300,-
+pw_swerve_8,custom,VCC,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,2,12,red,300,-
+pw_swerve_8,custom,GND,terminal_block,5.5-4Y,-,-,swerve_motor,XT90,F,1,12,black,300,-
+pw_torso,custom,VCC,high_current_relay,XT60,M,2,cable:pw_stp_motor_driver,XT60,F,2,12,red,300,-
+pw_torso,custom,GND,high_current_relay,XT60,M,1,cable:pw_stp_motor_driver,XT60,F,1,12,black,300,-
+sig_arm_left,custom,CANL,usb2canfd.can1,BARE-WIRE,-,-,openarm_hub_board,XT30(2+2)-F.G.B,F,3,26,black,1300,Populate signal pins 3/4 only. twist. Solder-tin the BARE-WIRE end
+sig_arm_left,custom,CANH,usb2canfd.can1,BARE-WIRE,-,-,openarm_hub_board,XT30(2+2)-F.G.B,F,4,26,red,1300,-
+sig_arm_right,custom,CANL,usb2canfd.can0,BARE-WIRE,-,-,openarm_hub_board,XT30(2+2)-F.G.B,F,3,26,black,1500,Populate signal pins 3/4 only. twist. Solder-tin the BARE-WIRE end
+sig_arm_right,custom,CANH,usb2canfd.can0,BARE-WIRE,-,-,openarm_hub_board,XT30(2+2)-F.G.B,F,4,26,red,1500,-
+sig_batt_en,custom,EN_IN_REF,battery_controller.J5,JST-XH-2P,F,1,switch_connector.J6,JST-XH-2P,F,1,24,yellow,140,-
+sig_batt_en,custom,EN_IN_SIG,battery_controller.J5,JST-XH-2P,F,2,switch_connector.J6,JST-XH-2P,F,2,24,yellow,140,-
+sig_estop,custom,HIGH_CURRENT_RELAY,switch_connector.J2,JST-XH-2P,F,1,emergency_stop_button,BARE-WIRE,-,2,24,yellow,250,Solder-tin the BARE-WIRE end
+sig_estop,custom,LOW_CURRENT_RELAY,switch_connector.J2,JST-XH-2P,F,2,emergency_stop_button,BARE-WIRE,-,1,24,yellow,250,-
+sig_high_current_relay,custom,GND,switch_connector.J8,JST-XH-2P,F,1,high_current_relay.J1,JST-XH-2P,F,1,24,black,40,-
+sig_high_current_relay,custom,HIGH_CURRENT_RELAY,switch_connector.J8,JST-XH-2P,F,2,high_current_relay.J1,JST-XH-2P,F,2,24,yellow,40,-
+sig_led_alarm,custom,LED_4,battery_controller.J7,JST-XH-4P,F,1,led_indicator.J1,JST-XH-4P,F,1,24,red,150,-
+sig_led_alarm,custom,HIGH_TEMPERATURE_SIG,battery_controller.J7,JST-XH-4P,F,2,led_indicator.J1,JST-XH-4P,F,2,24,yellow,150,-
+sig_led_alarm,custom,OVER_VOLTAGE_SIG,battery_controller.J7,JST-XH-4P,F,3,led_indicator.J1,JST-XH-4P,F,3,24,green,150,-
+sig_led_alarm,custom,LOW_VOLTAGE_SIG,battery_controller.J7,JST-XH-4P,F,4,led_indicator.J1,JST-XH-4P,F,4,24,blue,150,-
+sig_led_level,custom,GND,battery_controller.J6,JST-XH-5P,F,1,led_indicator.J2,JST-XH-5P,F,1,24,black,170,-
+sig_led_level,custom,LED_1,battery_controller.J6,JST-XH-5P,F,2,led_indicator.J2,JST-XH-5P,F,2,24,blue,170,-
+sig_led_level,custom,LED_2,battery_controller.J6,JST-XH-5P,F,3,led_indicator.J2,JST-XH-5P,F,3,24,green,170,-
+sig_led_level,custom,LED_3,battery_controller.J6,JST-XH-5P,F,4,led_indicator.J2,JST-XH-5P,F,4,24,yellow,170,-
+sig_led_level,custom,LED_4,battery_controller.J6,JST-XH-5P,F,5,led_indicator.J2,JST-XH-5P,F,5,24,red,170,-
+sig_lidar_1,cots,UART,lidar_controller_1,ZH-4P,F,-,lidar_1,ZH-4P,F,-,-,gray,100,Comes with the converter module (LD06-PI Lidar Cable Kit)
+sig_lidar_2,cots,UART,lidar_controller_2,ZH-4P,F,-,lidar_2,ZH-4P,F,-,-,gray,100,Comes with the converter module (LD06-PI Lidar Cable Kit)
+sig_low_current_relay,custom,GND,switch_connector.J7,JST-XH-2P,F,1,low_current_relay.J1,JST-XH-2P,F,1,24,black,140,-
+sig_low_current_relay,custom,LOW_CURRENT_RELAY,switch_connector.J7,JST-XH-2P,F,2,low_current_relay.J1,JST-XH-2P,F,2,24,yellow,140,-
+sig_power_button,custom,GND,switch_connector.J1,JST-XH-6P,F,1,power_button,BARE-WIRE,-,LED-,24,black,220,Solder-tin the BARE-WIRE end
+sig_power_button,custom,LOW_CURRENT_RELAY,switch_connector.J1,JST-XH-6P,F,2,power_button,BARE-WIRE,-,LED+,24,red,220,-
+sig_power_button,custom,LOW_CURRENT_RELAY,switch_connector.J1,JST-XH-6P,F,3,power_button,BARE-WIRE,-,3a,24,yellow,220,-
+sig_power_button,custom,EPEVER_TRACER,switch_connector.J1,JST-XH-6P,F,4,power_button,BARE-WIRE,-,4a,24,yellow,220,-
+sig_power_button,custom,BATT_EN_SIG,switch_connector.J1,JST-XH-6P,F,5,power_button,BARE-WIRE,-,4b,24,green,220,-
+sig_power_button,custom,BATT_EN_IN,switch_connector.J1,JST-XH-6P,F,6,power_button,BARE-WIRE,-,3b,24,green,220,-
+sig_power_sw,custom,GND,charge_transfer_delay_relay.J4,JST-XH-2P,F,1,switch_connector.J5,JST-XH-2P,F,1,24,black,240,-
+sig_power_sw,custom,POWER_SW,charge_transfer_delay_relay.J4,JST-XH-2P,F,2,switch_connector.J5,JST-XH-2P,F,2,24,yellow,240,-
+sig_stp_motor,custom,A+,stepper_driver,BARE-WIRE,-,-,stepper_motor,JST-SM-4P,F,1,26,red,100,Solder-tin the BARE-WIRE end
+sig_stp_motor,custom,A-,stepper_driver,BARE-WIRE,-,-,stepper_motor,JST-SM-4P,F,2,26,green,100,-
+sig_stp_motor,custom,B+,stepper_driver,BARE-WIRE,-,-,stepper_motor,JST-SM-4P,F,3,26,yellow,100,-
+sig_stp_motor,custom,B-,stepper_driver,BARE-WIRE,-,-,stepper_motor,JST-SM-4P,F,4,26,blue,100,-
+step_driver_to_board,custom,DIR-,stepper_driver,BARE-WIRE,-,-,linear_actuator.J1,JST-XH-4P,F,1,26,green,100,Solder-tin the BARE-WIRE end
+step_driver_to_board,custom,DIR+,stepper_driver,BARE-WIRE,-,-,linear_actuator.J1,JST-XH-4P,F,2,26,orange,100,-
+step_driver_to_board,custom,PUL-,stepper_driver,BARE-WIRE,-,-,linear_actuator.J1,JST-XH-4P,F,3,26,yellow,100,-
+step_driver_to_board,custom,PUL+,stepper_driver,BARE-WIRE,-,-,linear_actuator.J1,JST-XH-4P,F,4,26,red,100,-
+sw_hub_usb,cots,USB,pc,USB-A,M,-,switching_hub,USB-C-ANGLED,M,-,-,black,300,-
+swerve_can_1,custom,CANL,swerve_motor,JST-SM-2P,F,1,swerve_motor,JST-SM-2P,M,1,26,green,290,twist
+swerve_can_1,custom,CANH,swerve_motor,JST-SM-2P,F,2,swerve_motor,JST-SM-2P,M,2,26,yellow,290,-
+swerve_can_2,custom,CANL,swerve_motor,JST-SM-2P,F,1,swerve_motor,JST-SM-2P,M,1,26,green,550,twist
+swerve_can_2,custom,CANH,swerve_motor,JST-SM-2P,F,2,swerve_motor,JST-SM-2P,M,2,26,yellow,550,-
+swerve_can_3,custom,CANL,swerve_motor,JST-SM-2P,F,1,swerve_motor,JST-SM-2P,M,1,26,green,500,twist
+swerve_can_3,custom,CANH,swerve_motor,JST-SM-2P,F,2,swerve_motor,JST-SM-2P,M,2,26,yellow,500,-
+swerve_can_4,custom,CANL,swerve_motor,JST-SM-2P,F,1,canivore,BARE-WIRE,-,-,26,green,650,twist. Solder-tin the BARE-WIRE end
+swerve_can_4,custom,CANH,swerve_motor,JST-SM-2P,F,2,canivore,BARE-WIRE,-,-,26,yellow,650,-
+usb_imu,cots,USB,usb_hub_1,USB-A,M,-,imu,USB-C-ANGLED,M,-,-,black,450,-
+usb_lidar_1,cots,USB,usb_hub_1,USB-A,M,-,lidar_controller_1,USB-MICRO-B,M,-,-,black,200,Comes with the converter module (LD06-PI Lidar Cable Kit)
+usb_lidar_2,cots,USB,usb_hub_1,USB-A,M,-,lidar_controller_2,USB-MICRO-B,M,-,-,black,900,-
+usb_openarm_can,cots,USB,usb_hub_2,USB-A,M,-,usb2canfd,USB-B,M,-,-,blue,860,-
+usb_panel,cots,USB,pc,USB-C,M,-,panel_mount_usb,USB-C,M,-,-,-,600,-
+usb_photointerrupter,cots,USB,usb_isolator_2,USB-A,M,-,linear_actuator.arduino,USB-C,M,-,-,gray,550,-
+usb_swerve_can,cots,USB,usb_isolator_3,USB-A,M,-,canivore,USB-C,M,-,-,white,380,-

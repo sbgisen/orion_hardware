@@ -1,0 +1,7 @@
+Designator,Qty,Comment,Manufacturer,MPN,Footprint
+A1,1,Arduino Nano v3.x compatible module with a USB-C port (not Mini-B or Micro-B),-,-,Arduino_Nano
+"A1-1,A1-2",2,Pin socket 1x15 2.54mm,-,-,PinSocket_1x15_P2.54mm_Vertical
+C1,1,Aluminum electrolytic capacitor 10uF 50V radial,SamYoung,NXH 50V10 5*11,CP_Radial_D5.0mm_P2.00mm
+C2,1,Ceramic capacitor 100nF 50V X7R radial,TDK,FG28X7R1H104KNT06,C_Disc_D4.3mm_W1.9mm_P5.00mm
+"J1,J2,J3",3,Connector XH 4-pin vertical,JST,B4B-XH-A(LF)(SN),JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+J4,1,Connector XH 2-pin vertical,JST,B2B-XH-A(LF)(SN),JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical

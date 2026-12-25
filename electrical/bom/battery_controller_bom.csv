@@ -1,0 +1,24 @@
+Designator,Qty,Comment,Manufacturer,MPN,Footprint
+"C1,C4",2,Aluminum electrolytic capacitor 4.7uF 50V,Panasonic,EEE-HB1H4R7R,CP_Elec_5x5.8
+"C2,C5",2,Ceramic capacitor 1uF 50V X5R 0603,Murata,GRT188R61H105KE13D,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+"C3,C6",2,Aluminum electrolytic capacitor 10uF 50V,Panasonic,EEE-HB1H100P,CP_Elec_6.3x5.8
+D1,1,ESD protection diode 1-line 20V,Semtech,UCLAMP2011PW.C,D_0402_1005Metric_Pad0.77x0.64mm_HandSolder
+"D2,D3",2,Fast recovery diode 200V 4A,ROHM,RFN4RSM2STFTL1,TO-277A
+D4,1,Schottky diode 20V 3A,ROHM,RB051MM-2YTR,D_SOD-123F
+J1,1,Connector XH 8-pin vertical,JST,B8B-XH-A(LF)(SN),JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical
+J2,1,Connector XH 6-pin vertical,JST,B6B-XH-A(LF)(SN),JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical
+"J3,J4",2,Connector XT60 male vertical,AMASS,XT60U-M,AMASS_XT60-M_1x02_P7.20mm_Vertical
+J5,1,Connector XH 2-pin vertical,JST,B2B-XH-A(LF)(SN),JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+J6,1,Connector XH 5-pin vertical,JST,B5B-XH-A(LF)(SN),JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical
+J7,1,Connector XH 4-pin vertical,JST,B4B-XH-A(LF)(SN),JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+"L1,L2",2,Power inductor 3.3uH 4A,Murata,LQH5BPN3R3N38L,IND_LQH5BPN3R3N38L
+"PS1,PS2",2,Isolated DC-DC converter 48V to 5V 3W,Murata,NCS3S4805SC,Converter_DCDC_XP_POWER-ITQxxxxS-H_THT
+Q1,1,N-channel MOSFET,ROHM,RUC002N05T116,SOT-23-3
+R1,1,Resistor 10k 1% 0603,Panasonic,ERJ-3EKF1002V,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+R2,1,Resistor 50k 0.1% 0603 thin film,YAGEO,RT0603BRD0750KL,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+"R3,R5",2,Resistor 300R 5% 0603,Panasonic,ERJ-3GEYJ301V,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+"R4,R6",2,Resistor 1k 1% 0603,Panasonic,ERJ-3EKF1001V,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+RLY1,1,Signal relay SPDT 5V coil,Omron,G5V-1-T90 DC5,Relay_THT_G5V-1
+U1,1,Single 2-input NOR gate,ROHM,BD7LS02ZG-CTL,SOT-23-5_HandSoldering
+U2,1,Single 2-input NAND gate,ROHM,BD7LS00ZG-CTL,SOT-23-5_HandSoldering
+U3,1,Single inverter,ROHM,BD7LS04G-CTL,SOT-23-5_HandSoldering

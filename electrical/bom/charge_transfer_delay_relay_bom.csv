@@ -1,0 +1,12 @@
+Designator,Qty,Comment,Manufacturer,MPN,Footprint
+C1,1,Polypropylene film capacitor 0.1uF 630V,uxcell,CBB22 630V 104J,C_Rect_L16.5mm_W6.0mm_P15.00mm_MKT
+D1,1,Schottky diode 40V 1A,ROHM,RB160MM-40TR,D_SOD-123F
+"D2,D3",2,Rectifier diode 1000V 20A,ROHM,RRD20TJ10SGC9,TO-220-2_Vertical
+"J1,J2,J3,J6,J7,J8,J9,J11",8,Connector XT60 female vertical,AMASS,XT60U-F,AMASS_XT60-F_1x02_P7.20mm_Vertical
+J4,1,Connector XH 2-pin right angle,JST,S2B-XH-A-1(LF)(SN),JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal
+J5,1,Connector Mini-Fit Sr 2-pin right angle,Molex,42820-2223,Molex_Mini-Fit_Sr_42820-22XX_1x02_P10.00mm_Horizontal_ThermalVias
+J10,1,Connector XT90 female,AMASS,XT90H-F,AMASS_XT90-F
+"K1,K2",2,Power relay SPST-NO 24V coil,Omron,G4A-1A-PE DC24,Relay_Omron_G4A-1A-PE
+R1,1,Resistor 1M 1% 1206,Panasonic,ERJ-U08F1004V,R_1206_3216Metric
+R2,1,Resistor 220R 1% 2W metal film axial,Chanzon,-,R_Axial_DIN0614_L14.3mm_D5.7mm_P15.24mm_Horizontal
+RV1,1,Varistor 470V 10mm disc,Bourns,MOV-10D471K,RV_Disc_D12mm_W3.9mm_P7.5mm

@@ -1,0 +1,15 @@
+# KiCad
+*-backups/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+~*.lck
+.history/
+
+# draw.io
+*.bkp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

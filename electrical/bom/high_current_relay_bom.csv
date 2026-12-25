@@ -1,0 +1,12 @@
+Designator,Qty,Comment,Manufacturer,MPN,Footprint
+C1,1,Polypropylene film capacitor 0.1uF 630V,uxcell,CBB22 630V 104J,C_Rect_L16.5mm_W6.0mm_P15.00mm_MKT
+D1,1,Schottky diode 40V 1A,ROHM,RB160MM-40TR,D_SOD-123F
+D2,1,Zener diode 33V 500mW,ROHM,UFZVFHTE-1733B,D_SOD-323_HandSoldering
+D3,1,LED green 0603 525nm,OptoSupply,OSG50603C1E,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+J1,1,Connector XH 2-pin vertical,JST,B2B-XH-A(LF)(SN),JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+J2,1,Connector XT90 female,AMASS,XT90H-F,AMASS_XT90-F
+"J3,J4,J5,J6,J7",5,Connector XT60 female vertical,AMASS,XT60U-F,AMASS_XT60-F_1x02_P7.20mm_Vertical
+K1,1,Power relay SPST-NO 24V coil,Omron,G7EB-1A DC24,RELAY_G7EB-1AD_C24
+R2,1,Resistor 220R 1% 2W metal film axial,Chanzon,-,R_Axial_DIN0614_L14.3mm_D5.7mm_P15.24mm_Horizontal
+R3,1,Resistor 2k 1% 0603,Panasonic,ERJ-3EKF2001V,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+RV1,1,Varistor 470V 10mm disc,Bourns,MOV-10D471K,RV_Disc_D12mm_W3.9mm_P7.5mm

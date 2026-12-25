@@ -1,0 +1,7 @@
+Designator,Qty,Comment,Manufacturer,MPN,Footprint
+"D1,D2,D3,D4",4,LED red 5mm with built-in resistor 5V,OptoSupply,OSR6LU5B64A-5V,LED_D5.0mm
+D5,1,LED yellow 5mm with built-in resistor 5V,OptoSupply,OSY5LU5B64A-5V,LED_D5.0mm
+"D6,D7",2,LED yellow-green 5mm with built-in resistor 5V,OptoSupply,OSG8NU5B64A-5V,LED_D5.0mm
+J1,1,Connector XH 4-pin vertical,JST,B4B-XH-A(LF)(SN),JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+J2,1,Connector XH 5-pin vertical,JST,B5B-XH-A(LF)(SN),JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical
+"R1,R2,R3,R4,R5",5,Resistor 0R jumper 0603,ROHM,SFR03EZPJ000,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder

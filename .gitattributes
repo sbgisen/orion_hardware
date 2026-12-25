@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# 3D data: no line-ending conversion, no text diff
+*.stp  -text -diff
+*.stl  binary
+
+*.pdf  binary
+*.png  binary
+*.zip  binary
